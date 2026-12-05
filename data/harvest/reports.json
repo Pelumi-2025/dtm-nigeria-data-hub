@@ -40494,6 +40494,34 @@
   "duplicate_of": null
  },
  {
+  "url": "https://data.humdata.org/dataset/hdx-hapi-nga",
+  "title": "HDX HAPI Data for Nigeria",
+  "published": null,
+  "pdfs": [],
+  "source": "response.reliefweb.int",
+  "date_basis": "not stated",
+  "date_v": 2,
+  "component": "other",
+  "component_name": "Other DTM products",
+  "regions": [
+   "National / multi-region"
+  ],
+  "states": [],
+  "round": null,
+  "number": null,
+  "figures": {},
+  "text_hash": "0e1ed7fdf9ebf253f152386fb6c4253a",
+  "harvested": "2026-12-04T02:45:58Z",
+  "snippet": "Nigeria HDX HAPI Data for Nigeria This dataset contains data obtained from the\n[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),\nwhich provides standardized humanitarian indicators designed\nfor seamless interoperability from multiple sources.\nThe data facilitates automated workflows and visualizations\nto support humanitarian decision making.\nFor more information, please see the\u2026 Format",
+  "in_tracker": false,
+  "tracker_dup": false,
+  "pub_cat": "other",
+  "pub_regions": [],
+  "pub_states": [],
+  "pub_status": "dataset",
+  "duplicate_of": null
+ },
+ {
   "url": "https://reliefweb.int/report/nigeria/nigeria-emergency-tracking-tool-report-524-adamawa-state-19-25-january-2026",
   "title": "Nigeria \u2014 Emergency Tracking Tool Report 524 \u2014 Adamawa State (19\u201325 January 2026)",
   "published": null,
@@ -43009,34 +43037,6 @@
   ],
   "pub_status": "other source",
   "duplicate_of": "https://dtm.iom.int/reports/nigeria-ioms-dtm-celebrates-10-years-excellence-nigeria"
- },
- {
-  "url": "https://data.humdata.org/dataset/hdx-hapi-nga",
-  "title": "HDX HAPI Data for Nigeria",
-  "published": null,
-  "pdfs": [],
-  "source": "response.reliefweb.int",
-  "date_basis": "not stated",
-  "date_v": 2,
-  "component": "other",
-  "component_name": "Other DTM products",
-  "regions": [
-   "National / multi-region"
-  ],
-  "states": [],
-  "round": null,
-  "number": null,
-  "figures": {},
-  "text_hash": "0e1ed7fdf9ebf253f152386fb6c4253a",
-  "harvested": "2026-12-04T02:45:58Z",
-  "snippet": "Nigeria HDX HAPI Data for Nigeria This dataset contains data obtained from the\n[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),\nwhich provides standardized humanitarian indicators designed\nfor seamless interoperability from multiple sources.\nThe data facilitates automated workflows and visualizations\nto support humanitarian decision making.\nFor more information, please see the\u2026 Format",
-  "in_tracker": false,
-  "tracker_dup": false,
-  "pub_cat": "other",
-  "pub_regions": [],
-  "pub_states": [],
-  "pub_status": "dataset",
-  "duplicate_of": null
  },
  {
   "url": "https://dtm.iom.int/reports/nigeria-%E2%80%94-displacement-dashboard-1-december-2014",
