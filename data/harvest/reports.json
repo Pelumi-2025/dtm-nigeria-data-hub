@@ -55896,7 +55896,9 @@
   "date_basis": "Publications Tracker (publication date)",
   "date_v": 2,
   "pub_cat": "flash",
-  "pub_regions": [],
+  "pub_regions": [
+   "North East"
+  ],
   "pub_states": [],
   "pub_status": "counted"
  },
@@ -56619,7 +56621,9 @@
   "date_basis": "Publications Tracker (publication date)",
   "date_v": 2,
   "pub_cat": "mt_dash",
-  "pub_regions": [],
+  "pub_regions": [
+   "North East"
+  ],
   "pub_states": [],
   "pub_status": "counted"
  },
@@ -95186,7 +95190,7 @@
   "in_tracker": true,
   "date_basis": "Publications Tracker (publication date)",
   "date_v": 2,
-  "pub_cat": "other",
+  "pub_cat": "ses",
   "pub_regions": [
    "North East"
   ],
@@ -134798,5 +134802,49 @@
   ],
   "pub_states": [],
   "pub_status": "counted"
+ },
+ {
+  "url": "https://dtm.iom.int/reports/nigeria-transhumance-tracking-tool-flow-monitoring-dashboard-24-katsina-and-zamfara-states",
+  "title": "Nigeria \u2014 Transhumance Tracking Tool \u2014 Flow Monitoring Dashboard 24 \u2014 Katsina and Zamfara States (September 2026)",
+  "published": "2026-12-07",
+  "date_basis": "Publications Tracker (publication date)",
+  "date_v": 2,
+  "period_covered": null,
+  "pdfs": [
+   "https://dtm.iom.int/sites/g/files/tmzbdl1461/files/reports/TTT__Transhumance_Flow_Monitoring%20Report%20No%2024_September%202026.pdf"
+  ],
+  "source": "dtm.iom.int",
+  "kind": "report",
+  "component": "transhumance",
+  "component_name": "Transhumance Flow Monitoring",
+  "regions": [
+   "North Central & North West"
+  ],
+  "states": [
+   "Katsina",
+   "Zamfara"
+  ],
+  "round": null,
+  "number": 24,
+  "period_start": "2026-09-01",
+  "period_end": "2026-09-01",
+  "year": 2026,
+  "month": "2026-09",
+  "week": "2026-W36",
+  "figures": {},
+  "text_hash": "80f47f7bd043da037d60be91df07c8be",
+  "harvested": "2026-12-08T12:32:44Z",
+  "snippet": "  View all bookmarks IOM, through its Displacement Tracking Matrix (DTM), developed the Transhumance Tracking Tool (TTT) with four major components, including Transhumance Flow Monitoring. This tool collects data on transhumant migration flows, countries of origin and destinations, offering a comprehensive overview of livestock movements vital for sustainable coexistence and effective policy devel",
+  "in_tracker": true,
+  "pub_cat": "transhumance",
+  "pub_regions": [
+   "North Central & North West"
+  ],
+  "pub_states": [
+   "Katsina",
+   "Zamfara"
+  ],
+  "pub_status": "counted",
+  "duplicate_of": null
  }
 ]
