@@ -134951,5 +134951,141 @@
   ],
   "pub_states": [],
   "pub_status": "counted"
+ },
+ {
+  "url": "https://dtm.iom.int/reports/nigeria-transhumance-tracking-tool-flow-monitoring-dashboard-25-katsina-and-zamfara-states",
+  "title": "Nigeria \u2014 Transhumance Tracking Tool \u2014 Flow Monitoring Dashboard 25 \u2014 Katsina and Zamfara States (October 2026)",
+  "published": "2026-12-17",
+  "date_basis": "Publications Tracker (publication date)",
+  "date_v": 2,
+  "period_covered": null,
+  "pdfs": [
+   "https://dtm.iom.int/sites/g/files/tmzbdl1461/files/reports/TTT__Transhumance_Flow_Monitoring%20Report%20No%2025_October%202026.pdf"
+  ],
+  "source": "dtm.iom.int",
+  "kind": "report",
+  "component": "transhumance",
+  "component_name": "Transhumance Flow Monitoring",
+  "regions": [
+   "North Central & North West"
+  ],
+  "states": [
+   "Katsina",
+   "Zamfara"
+  ],
+  "round": null,
+  "number": 25,
+  "period_start": "2026-10-01",
+  "period_end": "2026-10-01",
+  "year": 2026,
+  "month": "2026-10",
+  "week": "2026-W40",
+  "figures": {
+   "herders": 19
+  },
+  "text_hash": "d6b351ce49b7f37fdd33fc87935fc0dc",
+  "harvested": "2026-12-18T07:13:57Z",
+  "snippet": "  View all bookmarks This report presents data from October 2026, collected through direct interviews and observations by DTM enumerators at three flow monitoring locations across Katsina and Zamfara States. The enumeration covered one local government areas (LGAs) in Katsina State (Safana) and two LGAs in Zamfara State (Bungudu and Gusau), all with the support of the European Union Fund. The prac",
+  "in_tracker": true,
+  "pub_cat": "transhumance",
+  "pub_regions": [
+   "North Central & North West"
+  ],
+  "pub_states": [
+   "Katsina",
+   "Zamfara"
+  ],
+  "pub_status": "counted",
+  "duplicate_of": null
+ },
+ {
+  "url": "https://dtm.iom.int/reports/nigeria-transhumance-tracking-tool-report-early-warning-and-early-response-dashboard-29",
+  "title": "Nigeria \u2014 Transhumance Tracking Tool Report \u2014 Early Warning and Early Response Dashboard 29 \u2014 Katsina and Zamfara States (October 2026)",
+  "published": "2026-12-17",
+  "date_basis": "Publications Tracker (publication date)",
+  "date_v": 2,
+  "period_covered": null,
+  "pdfs": [
+   "https://dtm.iom.int/sites/g/files/tmzbdl1461/files/reports/Nigeria%20%E2%80%94%20Transhumance%20Tracking%20Tool%20Report%20%E2%80%94%20Early%20Warning%20Dashboard%2029%20%28Octobe.pdf"
+  ],
+  "source": "dtm.iom.int",
+  "kind": "report",
+  "component": "ewer",
+  "component_name": "Early Warning & Early Response Dashboard",
+  "regions": [
+   "North Central & North West"
+  ],
+  "states": [
+   "Katsina",
+   "Zamfara"
+  ],
+  "round": null,
+  "number": 29,
+  "period_start": "2026-10-01",
+  "period_end": "2026-10-01",
+  "year": 2026,
+  "month": "2026-10",
+  "week": "2026-W40",
+  "figures": {},
+  "text_hash": "b6535f6be775d8cdff4851188455d473",
+  "harvested": "2026-12-18T07:13:59Z",
+  "snippet": "  View all bookmarks This report presents results from the alert tool for the period 01\u201321 October 2026. A network of key informants selected from members of the Community Peace Committees (CPCs) and local government area-based team leads were engaged for data collection. In October 2026, the TTT early warning tool captured three alerts in Gusau LGA of Zamfara State. The triangulated three alerts ",
+  "in_tracker": true,
+  "pub_cat": "ewer",
+  "pub_regions": [
+   "North Central & North West"
+  ],
+  "pub_states": [
+   "Katsina",
+   "Zamfara"
+  ],
+  "pub_status": "counted",
+  "duplicate_of": null
+ },
+ {
+  "url": "https://dtm.iom.int/reports/nigeria-transhumance-tracking-tool-report-early-warning-and-early-response-dashboard-28",
+  "title": "Nigeria \u2014 Transhumance Tracking Tool Report \u2014 Early Warning and Early Response Dashboard 28 \u2014 Katsina and Zamfara States (September 2026)",
+  "published": "2026-12-17",
+  "date_basis": "Publications Tracker (publication date)",
+  "date_v": 2,
+  "period_covered": null,
+  "pdfs": [
+   "https://dtm.iom.int/sites/g/files/tmzbdl1461/files/reports/Nigeria%20%E2%80%94%20Transhumance%20Tracking%20Tool%20Report%20%E2%80%94%20Early%20Warning%20Dashboard%2028%20%28Septem.pdf"
+  ],
+  "source": "dtm.iom.int",
+  "kind": "report",
+  "component": "ewer",
+  "component_name": "Early Warning & Early Response Dashboard",
+  "regions": [
+   "North Central & North West"
+  ],
+  "states": [
+   "Katsina",
+   "Zamfara"
+  ],
+  "round": null,
+  "number": 28,
+  "period_start": "2026-09-01",
+  "period_end": "2026-09-01",
+  "year": 2026,
+  "month": "2026-09",
+  "week": "2026-W36",
+  "figures": {
+   "alerts": 15
+  },
+  "text_hash": "ea832806675cf64f0a4a39cb614a4f4a",
+  "harvested": "2026-12-18T07:14:01Z",
+  "snippet": "  View all bookmarks This report presents results from the alert tool for the month of September 2026. A network of key informants selected from members of the Community Peace Committees (CPCs) and local government area-based team leads was engaged for data collection. In September 2026, the TTT early warning tool captured 15 alerts in Jibia and Safana LGAs of Katsina State, and Bungudu LGAs of Za",
+  "in_tracker": true,
+  "pub_cat": "ewer",
+  "pub_regions": [
+   "North Central & North West"
+  ],
+  "pub_states": [
+   "Katsina",
+   "Zamfara"
+  ],
+  "pub_status": "counted",
+  "duplicate_of": null
  }
 ]
